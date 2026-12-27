@@ -1,0 +1,10 @@
+{
+  "name": "رواق | لوحة إدارة المتجر",
+  "entry": "index.html",
+  "format": "static-html",
+  "files": [
+    "index.html",
+    "README.md",
+    "deployors.json"
+  ]
+}
